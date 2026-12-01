@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen Plotter Animation</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body id="penplotter">
+
+    <!-- NAV BAR -->
+    <div id="navbar-placeholder"></div>
+    <script src="/navbar.js"></script>
+
+    <div class="site-container">
+
+        <!-- TITLE & ARROWS -->
+        <div class="project-header">
+            <h1>Pen Plotter Animation</h1>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="halves-split-container">
+            <div>
+                <video autoplay loop muted playsinline class = "inline-video">
+                    <source src="../images/portfolio/penplotter/2s loop.mp4" type="video/mp4">
+                </video>
+                <br>
+                <div class="text-block">The Setup</div>
+                <br><br>
+                <div>
+                    <img src="../images/portfolio/penplotter/setup.png">
+                </div>
+                <br>
+                <div class="text-block">Analog Flipbook</div>
+                <br><br>
+                <div>
+                    <video autoplay loop muted playsinline class = "inline-video">
+                        <source src="../images/portfolio/penplotter/handflip.MOV" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <div>
+                <div class="text-block">
+                    I was introduced to pen plotters in my junior year of college, and this was one of my first experiments with it! I made a flipbook of my sister and me eating fruit snacks. The process went a little something like this:
+                    <ol>
+                        <li>Pick a video and crop it to desired duration</li>
+                        <li>Use ffmpeg to break the video into frames</li>
+                        <li>Select some frames (this one has 19)</li>
+                        <li>Edit the images in Photoshop to remove the background</li>
+                        <li>Put the edited images through drawingbotv3 and adjust parameters until you get the desired look</li>
+                        <li>Plot on the pen plotter!</li>
+                        <li>Scan each index card</li>
+                        <li>Use ffmpeg to put the images back into a video at your preferred frame rate (I used 7fps)</li>
+                    </ol>
+                </div>
+                <br><br>
+                <div class="text-block">
+                    The plotter ran for a total of 5 hours 5 minutes 56 seconds.
+                </div>
+                <br><br>
+                <div class="text-block">
+                    The pen moved a total distance of 351.08 meters.
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/projects.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PLOrk: Breath</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body id="breath">
+    <!-- NAV BAR -->
+    <div id="navbar-placeholder"></div>
+    <script src="/navbar.js"></script>
+
+    <div class="site-container">
+
+        <!-- TITLE + ARROWS -->
+        <div class="project-header">
+            <h1>Breath by Myra Norton & PLOrk</h1>
+        </div>
+
+        <!-- MAIN CONTENT -->
+
+        <div class="vid-item" onClick="document.getElementById('vid_frame').src='https://youtube.com/embed/playlist?list=PLSDFnXBp2a4nxMsPCt0cwlfJ-oMASUOcY&si=Hua3JZwFnxvL1IRs&index=5&autoplay=1'">
+            <iframe src="https://www.youtube.com/embed/CKgTsOq55PE?si=Aqe41yw9xG9tTiaI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <br>
+
+        <div class="text-block">
+            In my first year out of undergrad, I wrote a piece for the Princeton Laptop Orchestra (PLOrk) that was inspired by the idea of embodied music. I was following a guided meditation one morning and was invited to notice the pulse of my breath. Being surrounded by all things music at this point in my life, my mind immediately jumped to “pulse width modulation,” and I wondered if there was a way to create music from the pulse of my breath. I was soon serendipitously introduced to Avery Bedows, a Brooklyn-based creative that was working on an app called Totem, which allowed my idea to come to life.
+        </div>
+
+        <br><br>
+
+        <div class="text-block">
+            In this piece, each performer places their phone in their lap and simply breathes for 7 minutes. The Totem app relays breath data to a MAX patch on each player’s laptop. This software takes a pre-recorded audio file of each player saying their name, stretched over the course of 7 minutes, and adjusts the amplitude of the audio according to the breath data. The breath data also adjusts the brightness of the light bar laid next to each performer. As a performer breathes in, the audio will get louder and the light will grow brighter; as they exhale, the audio will grow softer and the light will grow dimmer. Each cycle of breath changes the pitch of the audio so that the players harmonize with each other. 
+        </div>
+
+        <br><br>
+
+        <div class="halves-split-container">
+            <div class="left">
+                <div class="text-block">
+                    This piece was performed as part of the Princeton Laptop Orchestra's annual showcase in April 2025, as seen in the YouTube video at the top of the page. It was premiered at the 35th anniversary celebration of Princeton's Council on Science and Technology (CST) in February 2025. Two clips of that performance are shown to the right. The top clip is an excerpt from the event recap video. The clip on the bottom shows members of the audience joining us in our meditation.
+                </div>
+                <br><br>
+                <img src="../images/portfolio/breath/max patch.png" type="images">
+                <br>
+                <div class="text-block">
+                    I am incredibly grateful to everyone that came together to make this piece happen! Avery Bedows’ creation of the Totem app was critical in the production of this piece. A user places their phone in their lap and rests it against their stomach so that, as they breathe, their body pushes the phone forward and backward. Totem uses the phone’s built-in gyroscope and various smoothing algorithms to derive a reasonable signal of the user’s breath. Avery was kind enough to add OSC to the app so that we could send the information to our MAX patch. The MAX patch was largely created and edited by PLOrk director, Jeff Snyder. The light bars were created by Davis Polito, who programmed them to be responsive to the breath data via OSC.
+                </div>
+            </div>
+
+            <div>
+                <video autoplay controls loop muted playsinline class = "inline-video">
+                    <source src="../images/portfolio/breath/cst1.mov" type="video/mp4">
+                </video>
+                <br>
+                <video autoplay controls loop muted playsinline class = "inline-video">
+                    <source src="../images/portfolio/breath/cst2.mov" type="video/mp4">
+                </video>
+                <br>
+                <div class="text-block">
+                    My role in this piece was largely that of a creative director. I brought my idea to PLOrk and led discussions about the direction of the piece. I made the compositional decisions, such as performance duration and pitch adjustments, and tested the necessary technologies (Totem app, Max patch, and light bars) with my collaborators (Avery Bedows, Jeff Snyder, and Davis Polito).
+                </div>
+
+                <br><br>
+
+                <img src="../images/portfolio/breath/rehearsal.jpg" type="images">
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/projects.js"></script>
+</body>
+</html>
