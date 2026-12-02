@@ -164,7 +164,7 @@ body#stampwalks {
 
 /* TEXT BLOCKS ------------------------------------------------ */
 
-h1, h2, h3, h4, h5, h6, p, .text-block, .text-block-stamps {
+h1, h2, h3, h4, h5, h6, p, .text-block, .text-block-stamps, .text-block-stamps-body {
     display: inline-block;
     background-color: rgba(255, 255, 255, 0.9);
     padding: 5px 15px;
@@ -183,6 +183,12 @@ h1, h2, h3, h4, h5, h6, p, .text-block, .text-block-stamps {
     font-family: stamps, verdana;
     font-size: 80px;
     padding-bottom: 20px;
+}
+
+.text-block-stamps-body {
+    font-family: stamps, verdana;
+    font-size: 60px;
+    padding-bottom: 0px;
 }
 
 .text-block ol {
