@@ -3,7 +3,7 @@ const projects = [
     "breath.html",
     "penplotter.html",
     "hemihats.html",
-    // "noiselaptop.html",
+    "noiselaptop.html",
     "stampfont.html",
     // "miniaturebooks.html",
     // "mki.html",
